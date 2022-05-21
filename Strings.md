@@ -1,5 +1,11 @@
 # Convert character to int  
 
-```c
+```cpp
 int j = ch - '0'; 
+``` 
+
+# Convert string to int  
+
+```cpp
+to_string(str);
 ``` 
