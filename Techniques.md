@@ -4,14 +4,14 @@ For example, in a m * n grid with towers which can guard all cells vertically an
 # 2.
 ```C
 if (x < 0) {
-   x = 1;
+   x = 0;
 } else {
   x = x;
 }
 ```
 use
 ```C
-x = max(1, x);
+x = max(0, x);
 ```
 
 
