@@ -21,5 +21,26 @@ void solve() {
 
 ```
 
-## (3) A 10000 * 10000 2-D array takes huge space. So don't use them and find an alternative way  
+## (3) Huge 2-D array
+A 10000 * 10000 2-D array takes huge space. So don't use them and find an alternative way  
+
+# 4. Cardinality technique
+For example, in a m * n grid with towers which can guard all cells vertically and horizontally, the number of unguarded rectangles is based on the two diff arrays (**x-diff** and **y-diff**). The count of xdiffs was 4 and counts of ydiffs was 3 and the number of unguarded rectangles is really all the possible **xdiff** and **ydiff** combinations.  
+
+# 5 Max function
+```C
+if (x < 0) {
+   x = 0;
+} else {
+  x = x;
+}
+```
+use
+```C
+x = max(0, x);
+```
+
+
+
+
 
