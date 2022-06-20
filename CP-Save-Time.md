@@ -7,7 +7,7 @@ return parent[i] = findParent(parent[i]);
 
 ## (2) Read and populate a 2D n * m matrix  
 ```C++
-void solve() {
+void readMatrixInto2DArray() {
     int n, m;
     cin >> n >> m;
     int a[n][m];
@@ -16,6 +16,18 @@ void solve() {
         for (int j = 0; j < m; j++) {
             cin >> a[i][j];           
         }        
+    }
+}
+
+```
+## (2.1) Print a n * m matrix  
+```C++
+void print2DMatrix() {
+    for (int i = 0; i < n; i++) {
+        for (int j = 0; j < m; j++) {
+            cout << a[i][j] << " ";           
+        }
+        cout << endl;
     }
 }
 
