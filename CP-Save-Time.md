@@ -40,6 +40,16 @@ use
 x = max(0, x);
 ```
 
+# 6 Read the ith row of an n * m matrix
+```C
+TODO
+```
+
+
+# 7 Read the ith column of an n * m matrix
+```C
+TODO
+```
 
 
 
