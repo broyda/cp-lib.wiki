@@ -5,7 +5,7 @@ Refer to union find code with path compression
 return parent[i] = findParent(parent[i]);
 ```
 
-## (1) Read and populate a 2D n * m matrix  
+## (2) Read and populate a 2D n * m matrix  
 ```C++
 void solve() {
     int n, m;
@@ -20,4 +20,6 @@ void solve() {
 }
 
 ```
+
+## (3) A 10000 * 10000 2-D array takes huge space. So don't use them and find an alternative way  
 
