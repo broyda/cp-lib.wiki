@@ -74,6 +74,11 @@ int j = ch - '0';
 ```cpp
 to_string(str);
 ``` 
+## Convert string to uppercase or lowercase  
+
+```cpp
+transform(s.begin(), s.end(), s.begin(), ::toupper);
+```
 
 
 
