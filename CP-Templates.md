@@ -80,5 +80,19 @@ to_string(str);
 transform(s.begin(), s.end(), s.begin(), ::toupper);
 ```
 
+## Run a while loop with a check for the size of the data structure
 
+```cpp
+while (q.size()) {
 
+   // Do something
+
+}
+``` 
+## Check if an int is greater than 0
+
+```cpp
+if (a/2) {
+    a.insert(a/2);
+}
+``` 
