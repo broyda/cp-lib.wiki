@@ -96,3 +96,12 @@ if (a/2) {
     a.insert(a/2);
 }
 ``` 
+
+## String contains() function in C++
+
+```cpp
+ if (s.find("H") != string::npos) {
+    // Do something
+}
+
+```
