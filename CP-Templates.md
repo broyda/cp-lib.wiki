@@ -105,3 +105,12 @@ if (a/2) {
 }
 
 ```
+
+## Loop until it hits the minimum of n and m
+
+```cpp
+while(i < min(m, n)) {
+   // Do something
+}
+
+```
