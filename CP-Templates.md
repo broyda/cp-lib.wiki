@@ -106,6 +106,17 @@ if (a/2) {
 
 ```
 
+## All ways to split a string into two parts
+
+```cpp
+         string x = b[i];
+ 
+        for (int j = 1; j < x.length(); j++)
+        {
+            string m = x.substr(0, j);
+            string n = x.substr(j);
+```
+
 ## Loop until it hits the minimum of n and m
 
 ```cpp
