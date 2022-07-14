@@ -72,7 +72,8 @@ int j = ch - '0';
 ## Convert string to int  
 
 ```cpp
-to_string(str);
+stoi(str);
+stol(str);
 ``` 
 ## Convert string to uppercase or lowercase  
 
