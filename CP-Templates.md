@@ -118,6 +118,24 @@ if (a/2) {
             string n = x.substr(j);
 ```
 
+# Replace all occurances of a particular substring in a string
+
+```cpp
+    size_t pos = 0;
+    string x = "WUB";
+    while (true)
+    {
+        pos = s.find(x, pos);
+        if (pos == string::npos) { // npos - no positions matched the specified string
+            break;
+        } 
+        s.erase(pos, x.length());
+        if (s[pos - 1] != ' ') {
+            s.insert(pos, " ");
+        }
+    }
+```
+
 ## Loop until it hits the minimum of n and m
 
 ```cpp
