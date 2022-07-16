@@ -177,4 +177,16 @@ vector<pair<int, int>> a(n);
     }
     cout << a[j - 1].first;
 ```
+# Fast data structures
 
+Heaps (priority queue), unordered_set  
+
+Unordered set takes linear O(1) time for a lookup!
+
+```c++
+unordered_set<int> s;
+s.insert(y);
+if (s.find() != s.end() {
+
+}
+```
