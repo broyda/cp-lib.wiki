@@ -144,3 +144,26 @@ while(i < min(m, n)) {
 }
 
 ```
+## Use a pair<int, int> data structure
+To solve problems wherein the initial index should be tracked throughout the solution. Refer to solution for problem 450A.cpp for an implementation.
+
+```cpp
+vector<pair<int, int>> a(n);
+
+    for (int i = 0; i < n; i++) {
+        int x;
+        cin >> x;
+        auto m = make_pair(i + 1, x);
+        a[i] = m;
+    }
+    // ---
+    while (j < a.size()) {
+        if (a[j].second > m) {
+            a[j].second = a[j].second - m;
+            a.push_back(a[j]);
+        }
+        j++;
+    }
+    cout << a[j - 1].first;
+```
+
