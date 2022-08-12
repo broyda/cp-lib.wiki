@@ -190,3 +190,12 @@ if (s.find() != s.end() {
 
 }
 ```
+
+# How to make a pair
+
+```c++
+make_pair(x, y);
+
+or {x,y}
+
+```
