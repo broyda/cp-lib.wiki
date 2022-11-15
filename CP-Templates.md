@@ -191,6 +191,10 @@ if (s.find() != s.end() {
 }
 ```
 
+# Multiset notes
+A set cannot contain duplicates, but a multiset can.  
+Multisets contain ordered elements and the first element set.begin() contains the smallest element.
+
 # How to make a pair
 
 ```c++
