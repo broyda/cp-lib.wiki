@@ -213,3 +213,19 @@ make_pair(x, y);
 or {x,y}
 
 ```
+
+# Array contains a certain element
+```C++
+// Example usage:
+// Suppose int a[20]
+// contains(a, 60)
+template<typename C, typename T>
+bool contains(C&& c, T e) { 
+    return std::find(std::begin(c), std::end(c), e) != std::end(c);
+};
+
+template<typename C, typename T>
+void check(C&& c, T e) {
+    std::cout << e << (contains(c,e) ? "" : " not") <<  " found\n";
+}
+```
