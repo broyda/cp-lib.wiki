@@ -253,9 +253,21 @@ template<class T,class...S>void dbs(string str,T t,S... s){int idx=str.find(',')
 
 # Modulus functions 
 ```C++
-#define ll long long int
+#include<bits/stdc++.h>
+using namespace std;
 
+#define ll long long int
+#define LD long double
+
+const int N = 200010;
+
+int inf = 1e9;
 int mod = 1e9 + 7;
+
+inline void add(int &a, int b) {
+  a += b;
+  if (a >= mod) a -= mod;
+}
 
 inline void sub(int &a, int b) {
   a -= b;
@@ -277,5 +289,29 @@ inline int power(int a, long long b) {
   }
   return res;
 }
+
+inline int inv(int a) {
+  a %= mod;
+  if (a < 0) a += mod;
+  int b = mod, u = 0, v = 1;
+  while (a) {
+    int t = b / a;
+    b -= t * a; swap(a, b);
+    u -= t * v; swap(u, v);
+  }
+  assert(b == 1);
+  if (u < 0) u += mod;
+  return u;
+}
+
+int fact[N];
+
+void pre() {
+    fact[0] = 1;
+    for(int i = 1; i < N; i++)
+        fact[i] = mul(fact[i - 1], i);
+    return;
+}
+
 
 ```
