@@ -249,7 +249,33 @@ template<class T,class...S>void dbs(string str,T t,S... s){int idx=str.find(',')
 #define debarr(a,n){}
 #define debmat(mat,row,col){}
 #endif
+```
 
+# Modulus functions 
+```C++
+#define ll long long int
 
+int mod = 1e9 + 7;
+
+inline void sub(int &a, int b) {
+  a -= b;
+  if (a < 0) a += mod;
+}
+
+inline int mul(int a, int b) {
+  return (int) ((long long) a * b % mod);
+}
+
+inline int power(int a, long long b) {
+  int res = 1;
+  while (b > 0) {
+    if (b & 1) {
+      res = mul(res, a);
+    }
+    a = mul(a, a);
+    b >>= 1;
+  }
+  return res;
+}
 
 ```
