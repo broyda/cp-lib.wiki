@@ -319,3 +319,13 @@ void pre() {
 
 
 ```
+# Find nth element in a set
+
+```C++
+set<int> my_set;
+////
+////
+int x = *std::next(my_set.begin(), n);
+
+
+```
