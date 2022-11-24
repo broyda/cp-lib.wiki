@@ -329,3 +329,12 @@ int x = *std::next(my_set.begin(), n);
 
 
 ```
+
+# Shorthand for loops
+Initialize to max of two values
+```C++
+for (int i = max(a,b); i < N; i++) {
+    // Do something
+}
+
+```
