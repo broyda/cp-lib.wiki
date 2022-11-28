@@ -349,21 +349,21 @@ do {
 
 # Using assert
 To check if the solutions from two different implementations (with the same input passed in) results in the exact same output
-```C++#
+```C++
 int i = solve1(n);
 int j = solve2(n);
 pr(i == j)
 ```
 
 # Formatting result to certain decimal positions
-```C++#
+```C++
 double y = abs(x1 - x2) + abs(y1 - y2);
 cout << fixed << setprecision(7) << sqrt(x) << " " << y << endl;
 ```
 
 #
 
-```C++#
+```C++
 
 
 
@@ -371,7 +371,7 @@ cout << fixed << setprecision(7) << sqrt(x) << " " << y << endl;
 
 #
 
-```C++#
+```C++
 
 
 
@@ -379,7 +379,7 @@ cout << fixed << setprecision(7) << sqrt(x) << " " << y << endl;
 
 #
 
-```C++#
+```C++
 
 
 
