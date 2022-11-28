@@ -352,7 +352,7 @@ To check if the solutions from two different implementations (with the same inpu
 ```C++#
 int i = solve1(n);
 int j = solve2(n);
-assert(i == j)
+pr(i == j)
 ```
 
 #
