@@ -355,12 +355,10 @@ int j = solve2(n);
 pr(i == j)
 ```
 
-#
-
+# Formatting result to certain decimal positions
 ```C++#
-
-
-
+double y = abs(x1 - x2) + abs(y1 - y2);
+cout << fixed << setprecision(7) << sqrt(x) << " " << y << endl;
 ```
 
 #
