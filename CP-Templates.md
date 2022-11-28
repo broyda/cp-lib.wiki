@@ -336,5 +336,53 @@ Initialize to max of two values
 for (int i = max(a,b); i < N; i++) {
     // Do something
 }
+```
+# next_permutation() example
+
+Generate all permutations.
+```C++
+vector<int> a = {0,1,2,3,4,5,6,7,8,9}
+do {
+  cout << a << endl;
+} while(next_permutation(v.begin(), v.end())
+```
+
+# Using assert
+To check if the solutions from two different implementations (with the same input passed in) results in the exact same output
+```C++#
+int i = solve1(n);
+int j = solve2(n);
+assert(i == j)
+```
+
+#
+
+```C++#
+
+
+
+```
+
+#
+
+```C++#
+
+
+
+```
+
+#
+
+```C++#
+
+
+
+```
+
+#
+
+```C++#
+
+
 
 ```
