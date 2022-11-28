@@ -196,7 +196,7 @@ A set cannot contain duplicates, but a multiset can.
 Multisets contain ordered elements and the first element set.begin() contains the smallest element.
 
 Deleting all occurences of an element in multiset.
-```
+```C++
 multiset<int> m = {1,1,1,2,3,4}
 m.erase(1); // Delete all occurances of '1'
 m.erase(m.find(1)); // Delete all occurances of '1'
