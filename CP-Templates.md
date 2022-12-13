@@ -237,9 +237,9 @@ multiset<int> m = {1,1,1,2,3,4}
 m.erase(1); // Delete all occurances of '1'
 m.erase(m.find(1)); // Delete all occurances of '1' (using the above line of code can cause subtle issues wherein all occurences of '1' are deleted). So choose the option correctly.
 ```
-Time complexities of sets:
-Insert (log n)
-Erase/Find (log n)  
+Time complexities of sets:  
+Insert (log n)  
+Erase/Find (log n)    
 Hence, m.erase(m.find(1)) will do the erase in O(log n) time complexity.
 
 # How to make a pair
@@ -414,7 +414,8 @@ cout << fixed << setprecision(7) << sqrt(x) << " " << y << endl;
 
 ```
 
-#
+# Deque
+Supports random access too, in addition to insertion and deletion from the front/back. 
 
 ```C++
 
