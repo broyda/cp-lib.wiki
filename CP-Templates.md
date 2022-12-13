@@ -4,7 +4,7 @@
 &p 
 ```
 means value _at_ p  
-means address _of_ p
+ampersand means address _of_ p (if used on RHS). If ampersand is used on LHS, then it is reference (and not "address of")
 
 arr is really arr + 0.
 Therefore, the end element happens to be arr + (n - 1)
@@ -235,11 +235,12 @@ Deleting all occurences of an element in multiset.
 ```C++
 multiset<int> m = {1,1,1,2,3,4}
 m.erase(1); // Delete all occurances of '1'
-m.erase(m.find(1)); // Delete all occurances of '1'
+m.erase(m.find(1)); // Delete all occurances of '1' (using the above line of code can cause subtle issues wherein all occurences of '1' are deleted). So choose the option correctly.
 ```
 Time complexities of sets:
 Insert (log n)
-Erase/Find (log n)
+Erase/Find (log n)  
+Hence, m.erase(m.find(1)) will do the erase in O(log n) time complexity.
 
 # How to make a pair
 
