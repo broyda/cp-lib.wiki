@@ -1,3 +1,39 @@
+## C++ pointer note
+```C++
+*p 
+&p 
+```
+means value _at_ p  
+means address _of_ p
+
+arr is really arr + 0.
+Therefore, the end element happens to be arr + (n - 1)
+end() is really the nth element e.g. the element after end of the array, so that works as exclusive in operations such as search/find etc.
+
+**Array pointers (iterators)  **  
+rend() -1th index  
+begin() 0th index  
+rbegin (n-1)th index  
+end() nth index (beyond the array)  
+
+& changes values inside the vector  (without the ampersand, the vector will not be effected  
+```C++
+    vector<int> a = {1,2,4,13};
+    for (int &x: a){
+      if (x > 3) {
+        x = 3;
+      }
+    }
+    for (int x: a) {
+      cout << x << " ";
+    }
+```
+**Output**:  
+1 2 3 3
+
+
+
+
 ## (1) Perform two operations on return statement  
 
 Refer to union find code with path compression  
