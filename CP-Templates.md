@@ -417,6 +417,16 @@ cout << fixed << setprecision(7) << sqrt(x) << " " << y << endl;
 # Deque
 Supports random access too, in addition to insertion and deletion from the front/back. 
 
+# Traverse cells up, down, left and right
+
+```C++
+int drows[] = {-1, 0, 1, 0};
+int dcols[] = {0, 1, 0, -1};
+for (int i = 0; i < 4; i++) {
+    int nrow = row + drows[i];
+    int ncol = col + dcols[i];
+} 
+```
 ```C++
 
 
