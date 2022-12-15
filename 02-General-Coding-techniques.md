@@ -7,3 +7,14 @@ if (done[n]) {
    return cache[n];
 }
 ```
+
+# Check stack size before calling stack.top() or such
+
+```C++
+if (!st.empty()) {
+   st.top();
+   st.pop();
+
+}
+
+```
