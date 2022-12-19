@@ -236,6 +236,9 @@ Deleting all occurences of an element in multiset.
 multiset<int> m = {1,1,1,2,3,4}
 m.erase(1); // Delete all occurances of '1'
 m.erase(m.find(1)); // Delete all occurances of '1' (using the above line of code can cause subtle issues wherein all occurences of '1' are deleted). So choose the option correctly.
+// Calling erase on an element that does not exist can cause runtime errors. So here's a defensive check:
+if (!s.empty() and s.count(n) > 0)
+   s.erase(s.find(n));			
 ```
 Time complexities of sets:  
 Insert (log n)  
