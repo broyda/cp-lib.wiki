@@ -150,8 +150,11 @@ if (a/2) {
 ```cpp
  if (s.find("H") != string::npos) {
     // Do something
+} 
+// or
+if (s.find(c) < s.length()) {	
+     // Do something	
 }
-
 ```
 
 ## All ways to split a string into two parts
