@@ -247,13 +247,12 @@ if (!mset.empty() and mset.count(n) > 0)
    mset.erase(mset.find(n));			
 ```
 
-Erase an element for which we have an iterator hook.  
+3. Erase an element for which we have an iterator hook.  
 ```C++
 auto it = mset.upper_bound(x);
 if (it != mset.end()) {
     mset.erase(it);
 }
-
 ```
 Time complexities of sets:  
 Insert (log n)  
@@ -264,9 +263,7 @@ Hence, m.erase(m.find(1)) will do the erase in O(log n) time complexity.
 
 ```c++
 make_pair(x, y);
-
 or {x,y}
-
 ```
 
 # Array contains a certain element
