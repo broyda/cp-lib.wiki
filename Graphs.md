@@ -2,4 +2,6 @@
 The core idea is - there exist atleast one node with indegree = 0 that acts as a "seed".
 
 #Topological sorting
-Whenever problem says, prereuisites then topological sorting should be considered.
+Whenever problem says, prerequisites then topological sorting should be considered.  
+
+Topological sorting is applicable ONLY in case of DAGs (Direted Acyclic Graphs). In case the graph has cycle(s), topological sorting cannot be performed on it.
