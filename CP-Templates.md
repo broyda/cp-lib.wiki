@@ -114,8 +114,12 @@ TODO
 
 ```cpp
 int j = ch - '0'; 
+int k = ch - 'a';
 ``` 
-
+## Convert string to int  
+```c++
+char x = num + 'a'; // If you've used int k = ch - 'a'; for the encoding
+```
 ## Convert string to int  
 
 ```cpp
