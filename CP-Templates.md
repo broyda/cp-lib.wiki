@@ -456,3 +456,5 @@ pq.insert(-data);
 
 
 ```
+When to use priority queue?  
+If the use case deals with ONLY find minimum or find maximum and we do not really care of the order of anything else that's on the data structure, priority queue is the way to go.  
