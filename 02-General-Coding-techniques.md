@@ -33,4 +33,4 @@ For the problem STL App 5.1 Count how many intervals wherein a specific number l
 How many intervals wherein y >= Li AND y <= Ri  
 The complement is y < Li OR y > Ri  
 Transform this to a form upperbound and lowerbound functions can understand e.g.  
-Li < y OR Ri < y  Count them individually and notice that they are disjoint sets so we can just sum them up to get the answer (after using some math for complement etc.)
+Li > y OR Ri < y  Count them individually and notice that they are disjoint sets so we can just sum them up to get the answer (after using some math for complement etc.)
