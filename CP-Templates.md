@@ -446,8 +446,13 @@ for (int i = 0; i < 4; i++) {
     int ncol = col + dcols[i];
 } 
 ```
-```C++
 
+# Priority Queue (reverse sort)
+Priority queues, by default, returns the max element. In order to return the minimum element instead, we insert by negating the number.  
+
+```C++
+priority_queue<int> pq;
+pq.insert(-data);
 
 
 ```
