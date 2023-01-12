@@ -458,3 +458,17 @@ pq.insert(-data);
 ```
 When to use priority queue?  
 If the use case deals with ONLY find minimum or find maximum and we do not really care of the order of anything else that's on the data structure, priority queue is the way to go.  
+
+# Interesting usage of the swap function
+Avoid writing multiple conditional logic for example if n > m { do this } and n <= m { do that }. Insead swap n and m. Arrays can be swapped too.
+
+```C++
+if (n > m) {
+   swap(n, m);
+   swap(arr_a, arr_b);
+}
+```
+
+}
+
+
