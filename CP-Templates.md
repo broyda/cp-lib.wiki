@@ -470,8 +470,8 @@ if (n > m) {
 ```
 
 # How big of arrays can be created?
-Inside a function, 10^6  
-In global scope, 10^8
+Inside a function, 10^6  (stack)
+In global scope, 10^8 (heap)
 
 
 
