@@ -469,7 +469,7 @@ if (n > m) {
 }
 ```
 
-# How big arrays can be created
+# How big of arrays can be created?
 Inside a function, 10^6  
 In global scope, 10^8
 
