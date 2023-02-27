@@ -10,7 +10,14 @@ Topological sorting is applicable ONLY in case of DAGs (Directed Acyclic Graphs)
 Works for DAGs, for graphs with cycles need Djisktra's algorithm.  
 
 # BFS Coding
-Key takeaways  
+**Problems discussed**
+1. Shortest path from source to destination given that certain cells are blocking. Uses implicit graph concept for the solution.  
+2. Print path for the above.  
+3. Variant wherein traversal is replaced by a knight. Manhattan distance = 3 concept
+4. How many shortest paths exist in the first problem
+
+
+**Key takeaways**
 1. First problem: In BFS, the distance array itself acts like a visited array. We initialize the distance to specific nodes as infinity, so in case distance is infinity, then its unvisited.  
 2. More relaxing and general condition  (note: since BFS traverses layer by layer, it is guaranteed that there are no multiple distances involved here. The only distance is the one set by the condition below e.g. current node's distance + 1
 ```Cpp
@@ -23,4 +30,6 @@ if (dist[node] = 1e9) {
    dist[node] = dist[cur] + 1;
 }
 ```
+3. Data structure wise, the explicit version of the graph is easier to deal with than the implicit grid based data structure. Logic remains pretty much the same.Implicit means you're creating a graph from the rules inherent in the problem statement. Explicit means to use a proper data structure for the graph (say, adjacency list).
+4. Instructor mentions there are only a limited set of ideas.
 
