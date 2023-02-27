@@ -8,3 +8,19 @@ Topological sorting is applicable ONLY in case of DAGs (Directed Acyclic Graphs)
 
 #### Finding the shortest path from a given node to all other nodes using topological sorting   
 Works for DAGs, for graphs with cycles need Djisktra's algorithm.  
+
+# BFS Coding
+Key takeaways  
+1. First problem: In BFS, the distance array itself acts like a visited array. We initialize the distance to specific nodes as infinity, so in case distance is infinity, then its unvisited.  
+2. More relaxing and general condition  (note: since BFS traverses layer by layer, it is guaranteed that there are no multiple distances involved here. The only distance is the one set by the condition below e.g. current node's distance + 1
+```
+// "node" is current's neighbor
+if (dist[node] > dist[cur] + 1) {
+   dist[node] = dist[cur] + 1;
+}
+// instead of 
+if (dist[node] = 1e9) {
+   dist[node] = dist[cur] + 1;
+}
+```
+
