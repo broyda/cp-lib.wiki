@@ -479,6 +479,16 @@ In global scope, 10^8 (heap)
 
 If you have a sorted vector, you may want to consider performing [binary search](https://en.wikipedia.org/wiki/Binary_search_algorithm) with [std::lower_bound()](https://en.cppreference.com/w/cpp/algorithm/lower_bound) instead. This will be logarithmic in the size of the vector.
 
+```cpp
+int howmany(vector<long long> &a, int startIndex, int num) {
+	auto last = upper_bound(a.begin() + startIndex, a.end(), num);
+	auto first =  lower_bound(a.begin()  + startIndex , a.end(), num);
+	int count = last - first;
+	return count;
+}
+```
+
+
 # Handling -1 when array actually contains negative numbers
 
 Create a separate done[n] array. So by cross referencing the done array, we know whether the cache array has a computed -1 or a default -1.
