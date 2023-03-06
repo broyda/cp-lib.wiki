@@ -473,6 +473,9 @@ if (n > m) {
 Inside a function, 10^6  (stack)
 In global scope, 10^8 (heap)
 
+# Note on STL find versus lower_bound functions  
 
+[std::find()](https://en.cppreference.com/w/cpp/algorithm/find) performs [linear search](https://en.wikipedia.org/wiki/Linear_search), i.e., it goes element by element until it finds the value it's looking for. It is linear regardless of whether or not the collection is sorted.
 
+If you have a sorted vector, you may want to consider performing [binary search](https://en.wikipedia.org/wiki/Binary_search_algorithm) with [std::lower_bound()](https://en.cppreference.com/w/cpp/algorithm/lower_bound) instead. This will be logarithmic in the size of the vector.
 
