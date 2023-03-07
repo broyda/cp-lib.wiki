@@ -1,0 +1,8 @@
+# Common techniques
+1. Sorting and applying some greey idea
+2. Multiset/priority queue - insert/delete based on some property    
+3. Reversal of approach/thinking backward  
+4. Splitting dimension - for example, converting a 2 D problem into couple 1D's and arguing for one dimension.  
+5. Classical ideas - range based etc. (finish first/last etc.)  
+
+
