@@ -4,5 +4,8 @@
 3. Reversal of approach/thinking backward  
 4. Splitting dimension - for example, converting a 2 D problem into couple 1D's and arguing for one dimension.  
 5. Classical ideas - range based etc. (finish first/last etc.)  
+6. classical problems - machine job allocation  
+   Variants - starting time, length, ending time - Earliest ending time yields the best solution  
+
 
 
