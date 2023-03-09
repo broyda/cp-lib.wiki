@@ -1,3 +1,9 @@
+# Simple adjacency list representation
+```cpp
+vector<int> adj[n + 1];
+```
+If we create an array of vectors, that need not be sent as &adj inside a function since all arrays are passed by reference.  
+
 # Kuhn's algorithm
 The core idea is - there exist atleast one node with indegree = 0 that acts as a "seed".
 
