@@ -57,7 +57,48 @@ void dfs(int node) {
    }
    out_time[node] = count++;
 }
+```
 
+# DFS Snippet
+
+```cpp
+void dfs(int node, vector<int> adj[], int visited[], int ans[]) {
+	ans[node] = 0;
+    visited[node] = 1; 
+    pr(node, ans[node]);
+    for(auto nbr : adj[node]) {
+    	pr(nbr);
+        if(!visited[nbr]) {
+            dfs(nbr, adj, visited, ans);
+            ans[node] += (1 + ans[nbr]); 
+        }
+    }
+}
+
+void solve() {
+	int n;
+	cin >> n;
+	vector<int> adj[n + 1];
+	int visited[n+1] = {0};	
+	for (int i = 2; i <= n; ++i)
+	{
+		int m;
+		cin >> m;
+		adj[i].push_back(m);
+		adj[m].push_back(i);
+	}
+        // Debugging only - print adjacency matrix
+	for (int i = 0; i <= n; ++i)
+	{
+		for (auto x: adj[i]) {
+			pr(i, x);
+		}
+	}
+	int ans[n+1];
+	dfs(1, adj, visited, ans);
+
+	
+}
 
 
 ```
