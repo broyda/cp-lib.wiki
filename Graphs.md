@@ -42,3 +42,23 @@ if (dist[node] = 1e9) {
 # 0-1 BFS Theory
 There is an interesting property of the queue that is used to push/pop the nodes into. Beyond a certain line will be nodes which are at a distance (x+1) and not x. x is the distance of the node that we are currently processing (e.g. the queue's top). Technically, we use DEQUE to push at the back. So some nodes may be pushed twice into the queue.
 
+# How to keep track of IN-TIME and OUT-TIME?
+
+```cpp
+int count = 0; // global
+int in_time[n];
+int out_time[n];
+void dfs(int node) {
+   in_time[node] = count++;
+   // No need for a special check on the leaf node since the following 
+   // for loop won't be executed   
+   for (neighbor: adj[node]) {
+      dfs(neighbor);
+   }
+   out_time[node] = count++;
+}
+
+
+
+```
+
