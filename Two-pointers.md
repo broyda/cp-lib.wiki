@@ -1,0 +1,1 @@
+Most two pointer problems can be solved using binary search too, but the time complexity differs.
