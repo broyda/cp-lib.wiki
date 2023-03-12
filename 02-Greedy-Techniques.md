@@ -11,7 +11,7 @@
 8. **Knapsack** - Dynamic Programming  
    **Fractional knapsack** - Greedy  
    whereas  
-   **Activity Selection ** - Greedy  
+   **Activity Selection** - Greedy  
    **Weighted Activity Selection** - Dynamic Programming  
 
 
