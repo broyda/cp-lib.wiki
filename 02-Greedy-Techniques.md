@@ -8,11 +8,11 @@
    Variants - starting time, length, ending time - Earliest ending time yields the best solution  
 
 7. Multiset can be used when priority queues are used. Consider multiset as superset of PQs.
-8. Knapsack - Dynamic Programming  
-   Fractional knapsack - Greedy  
+8. **Knapsack** - Dynamic Programming  
+   **Fractional knapsack** - Greedy  
    whereas  
-   Activity Selection - Greedy
-   Weighted Activity Selection - Dynamic Programming  
+   **Activity Selection **- Greedy
+   **Weighted Activity Selection** - Dynamic Programming  
 
 
 
