@@ -103,3 +103,17 @@ void solve() {
 
 ```
 
+# Prim's versus Kruskal's algorithms - which ones to use when?
+
+Depends on the problem at hand. Complexity wise they are pretty much the same. However, there may be some problems that are better "suited" to the underlying implementation of either one of these two mainstream algorithms. So it's good to know the implementation of both.  
+
+## Prim's sample implementation
+```cpp
+
+```
+
+## Kruskal's sample implementation
+```cpp
+
+```
+
