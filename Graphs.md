@@ -200,6 +200,7 @@ void solve() {
     
     vector<vector<int>> adj[n];
     for (int i = 0; i < e; ++i) {
+        // Input has been provided as a triplet [x, y, weight of the edge xy]
     	int x, y, weight;
     	cin >> x >> y >> weight;
 
