@@ -117,3 +117,7 @@ Depends on the problem at hand. Complexity wise they are pretty much the same. H
 
 ```
 
+
+# Debugging 
+1. For 0-based graphs, define the adjacency matrix in the (n) format.  
+   For 1-based graphs, define the adjacency matrix in the (n + 1) format. Else program leads to hard to find bugs.  
