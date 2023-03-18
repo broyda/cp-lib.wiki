@@ -8,3 +8,4 @@ In a method local array, the max size of an array is less than what could have b
 For problems that involves factors etc. try out creative ways to store meta data in the sieve array itself. For example,  
 1. Sieve array can store number of times a prime say 7 is multiplied for a given large number **n** during the precomputation step. Refer L4 of Str lecture - the last problem discussed.    
 2. Store backpointers for all numbers 1 through n as to which prime number was used to mark this number as a composite. For this the array need to be initialized with the numbers themselves (e.g. a[5] = 5, a[6] = 6 and so on because doing so with also cause the primes to record the fact that they themselves are their factors). Refer L4 of Str lecture 25:00.
+3. Fact: For a given number **n**, primes <= **sqrt(n)** are enough to generate all prime factors. For example, for 57 (3 * 19), 3 is enough to generate the remaining prime factors.  
