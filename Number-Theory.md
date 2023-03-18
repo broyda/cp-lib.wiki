@@ -3,3 +3,8 @@ Because we incur an extra log(n) cost when performing a sqrt function. Using the
 
 # Global versus method local declaration of an array
 In a method local array, the max size of an array is less than what could have been defined globally.
+
+# Problem solving technique
+For problems that involves factors etc. try out creative ways to store meta data in the sieve array itself. For example,  
+1. Sieve array can store number of times a prime say 7 is multiplied for a given large number **n** during the precomputation step.
+2. Store backpointers for all numbers 1 through n as to which prime number was used to mark this number as a composite. For this the array need to be initialized with the numbers themselves (e.g. a[5] = 5, a[6] = 6 and so on because doing so with also cause the primes to record the fact that they themselves are their factors)
