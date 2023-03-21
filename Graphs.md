@@ -255,7 +255,7 @@ void solve() {
 
 # Disjoint set union (DSU)
 
-When we implement path compression using the following line inside a recursive function, the code essentially is resetting the parent node of every node in the path (from the parent to that specific node for which we want to find the parent for) to the representative parent.  
+When we implement path compression using the following line inside a recursive function, the code essentially is resetting the parent node of **every node** in the path (from the parent to that specific node for which we want to find the parent for) to the representative parent.  
 ```c++
 int find_set(int v) {
    if (v == parent[]) {
