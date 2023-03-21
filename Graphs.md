@@ -252,3 +252,19 @@ void solve() {
 # Debugging 
 1. For 0-based graphs, define the adjacency matrix in the (n) format.  
    For 1-based graphs, define the adjacency matrix in the (n + 1) format. Else program leads to hard to find bugs.  
+
+# Disjoint set union (DSU)
+
+When we implement path compression using the following line inside a recursive function, the code essentially is resetting the parent node of every node in the path (from the parent to that specific node for which we want to find the parent for) to the representative parent.  
+```c++
+int find_set(int v) {
+   if (v == parent[]) {
+     return v;
+   }
+   return parent[v] = find_set(parent[v]):
+}
+
+
+
+
+```
