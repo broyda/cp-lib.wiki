@@ -30,3 +30,15 @@ One approach (with printing knapsack solutions as an illustrative example) is to
 ## Notes on Day 2 Part 4 (DS)
 If we pass the vector where we cache the solution as a reference, we need to push back, call recursion (at the end of which it will print the solution) and pop back. This is classical backtracking in action.  
 Printing all solutions are exponential in nature (because it uses backtracking). Therefore, you will most likely be tested to write ONE particular solution.  
+
+## If -1 is a legit return value, how do we distinguish between the -1 (the default) and a legit return value of -1?
+
+Keep a separate boolean array and use the check:
+
+```cpp
+ if (done[x]) {
+      return dp[x][y];
+ } else {
+    // Invoke recursive function
+ }
+```
