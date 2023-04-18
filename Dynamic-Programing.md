@@ -26,3 +26,6 @@ for (int v: adj[u]) {
 One approach (with printing knapsack solutions as an illustrative example) is to:  
 - First confirm there indeed exists a solution.  
 - And then run the recurrence a second time (which will be fasiter since values are cached) and then adjust the print statements in those areas of the code where a solution does exist.
+
+## Notes on Day 2 Part 4 (DS)
+If we pass the vector where we cache the solution as a reference, we need to push back, call recursion (at the end of which it will print the solution) and pop back. This is classical backtracking in action.  
