@@ -20,3 +20,9 @@ for (int v: adj[u]) {
    }   
 }
 ```
+
+## Printing solutions
+
+One approach (with printing knapsack solutions as an illustrative example) is to:  
+- First confirm there indeed exists a solution.  
+- And then run the recurrence a second time (which will be fasiter since values are cached) and then adjust the print statements in those areas of the code where a solution does exist.
