@@ -1,3 +1,9 @@
+## Notes on recursion
+- Do not try to reason about recursion by "tracing through" the variable values _across_ the recursive calls. This is a futile exercise.  
+- On usage of global variables  
+  >  Dont change a global variable, just read it.  or,  
+  >  Change a global variable, but do not use the global variable anywhere for any computation, conditional logic etc.  
+
 ## Dynamic Programming on Trees
 Do not mix recursion and memoization inside one for loop say within the for loop that invokes the dfs.Instead separate them out because in harder problems, that's useful.
 ```C++
