@@ -48,3 +48,6 @@ Keep a separate boolean array and use the check:
     // Invoke recursive function
  }
 ```
+
+## Note on overflow
+Using 1 + INT_MAX may cause overflow, so use 1 + 19e instead that wont cause an overflow.  
