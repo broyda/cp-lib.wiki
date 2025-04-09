@@ -1,6 +1,14 @@
+# Debugging 
+1. For 0-based graphs, define the adjacency matrix in the (n) format.  
+   For 1-based graphs, define the adjacency matrix in the (n + 1) format. Else program leads to hard to find bugs.  
+
 # Simple adjacency list representation
 ```cpp
 vector<int> adj[n + 1];
+```
+This is saying, we have an array with size (n + 1), and each of these n + 1 slots are occupied by a vector of type integer. So if we want to change the type, we can say something like  
+```cpp
+pair<int, int> adj[n + 1]
 ```
 If we create an array of vectors, that need not be sent as &adj inside a function since all arrays are passed by reference.  
 
@@ -249,9 +257,7 @@ void solve() {
 ```
 
 
-# Debugging 
-1. For 0-based graphs, define the adjacency matrix in the (n) format.  
-   For 1-based graphs, define the adjacency matrix in the (n + 1) format. Else program leads to hard to find bugs.  
+
 
 # Disjoint set union (DSU)
 
